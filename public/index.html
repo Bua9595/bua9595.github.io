@@ -780,7 +780,7 @@ Hands-on, structured, and shipping real tools.</p>
                         const distance = dx * dx + dy * dy;
                         if (distance < (canvas.width / 7) * (canvas.height / 7)) {
                             const opacity = 1 - (distance / 20000);
-                            ctx.strokeStyle = `rgba(200, 50, 50, ${opacity})`;
+                            ctx.strokeStyle = `rgba(57, 255, 20, ${opacity})`;
                             ctx.lineWidth = 0.5;
                             ctx.beginPath();
                             ctx.moveTo(particlesArray[a].x, particlesArray[a].y);
@@ -926,23 +926,37 @@ Hands-on, structured, and shipping real tools.</p>
             let isDeleting = false;
             let typingTimer = null;
 
-            function type() {
-                const currentTitle = titles[titleIndex] || '';
-                if (isDeleting) {
-                    typingElement.textContent = currentTitle.substring(0, charIndex--);
-                } else {
-                    typingElement.textContent = currentTitle.substring(0, charIndex++);
-                }
-                let speed = isDeleting ? 75 : 150;
-                if (!isDeleting && charIndex === currentTitle.length) {
-                    speed = 1500; isDeleting = true;
-                } else if (isDeleting && charIndex <= 0) {
-                    isDeleting = false;
-                    titleIndex = (titleIndex + 1) % titles.length;
-                    speed = 400;
-                }
-                typingTimer = setTimeout(type, speed);
-            }
+            
+function type() {
+    const currentTitle = titles[titleIndex] || '';
+
+    const typingSpeed = 150;
+    const deletingSpeed = 75;
+    const holdTime = 4000;
+    const pauseBetweenTitles = 500;
+
+    if (isDeleting) {
+        charIndex = Math.max(0, charIndex - 1);
+    } else {
+        charIndex = Math.min(currentTitle.length, charIndex + 1);
+    }
+
+    typingElement.textContent = currentTitle.substring(0, charIndex);
+
+    let speed = isDeleting ? deletingSpeed : typingSpeed;
+
+    if (!isDeleting && charIndex === currentTitle.length) {
+        speed = holdTime;
+        isDeleting = true;
+    } else if (isDeleting && charIndex === 0) {
+        isDeleting = false;
+        titleIndex = (titleIndex + 1) % titles.length;
+        speed = pauseBetweenTitles;
+    }
+
+    typingTimer = setTimeout(type, speed);
+}
+
 
             function restartTyping(lang) {
                 if (typingTimer) clearTimeout(typingTimer);
