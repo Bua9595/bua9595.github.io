@@ -7,7 +7,7 @@
 
     <!-- Primary SEO -->
     <title>Florian Bujupi — IT Support, Automation & Portfolio</title>
-    <meta name="description" content="Portfolio von Florian Bujupi — Staatlich geprüfter Technischer Assistent für Informatik. Python-Automatisierung, IT-Support, APIs und Daten. Projekte ansehen." />
+    <meta name="description" content="Portfolio von Florian Bujupi — Staatlich geprüfter Technischer Assistent für Informatik. IT-Support, Webentwicklung, Automatisierung und individuelle IT-Dienstleistungen in der Schweiz." />
     <meta name="author" content="Florian Bujupi" />
     <meta name="keywords" content="Florian Bujupi, IT Support, Python Automation, Portfolio, Junior IT, Informatik" />
     <link rel="canonical" href="https://bua9595.github.io/" />
@@ -34,7 +34,7 @@
         "name": "Florian Bujupi",
         "url": "https://bua9595.github.io/",
         "jobTitle": "Staatlich geprüfter Technischer Assistent für Informatik",
-        "knowsAbout": ["IT Support", "Python", "Automation", "REST APIs", "SQL"],
+        "knowsAbout": ["IT Support", "Python", "Automation", "REST APIs", "SQL", "Web Development", "Microsoft 365", "Docker", "AI-assisted Software Development"],
         "sameAs": [
           "https://github.com/Bua9595",
           "https://www.linkedin.com/in/florian-bujupi/"
@@ -384,11 +384,9 @@
         }
 
         .timeline-year { position: absolute; top: 15px; margin: 0; transform: none; }
-        .timeline-item.left .timeline-year { right: -90px; text-align: left; }
-        .timeline-item.right .timeline-year { left: -90px; text-align: right; }
-        .timeline .timeline-item:first-of-type.left .timeline-year { right: -120px; }
-        .timeline .timeline-item:nth-of-type(2).right .timeline-year { left: -120px; }
-        .timeline .timeline-item:nth-of-type(3).left .timeline-year { right: -120px; }
+        .timeline-item.left .timeline-year, .timeline-item.right .timeline-year { position: static; margin: 0 0 0.5rem; }
+        .timeline-item.left .timeline-year { text-align: right; }
+        .timeline-item.right .timeline-year { text-align: left; }
 
         .timeline-year span {
             display: inline-block; padding: 2px 10px;
@@ -468,7 +466,7 @@
             .timeline::after { left: 31px; }
             .timeline-item { width: 100%; padding-left: 70px; padding-right: 25px; }
             .timeline-item.left, .timeline-item.right { left: 0%; text-align: left; }
-            .timeline-item .timeline-year { position: static; margin: 0 0 0.75rem 0; text-align: left; }
+            .timeline-item.left .timeline-year, .timeline-item.right .timeline-year { position: static; margin: 0 0 0.75rem 0; text-align: left; }
         }
     </style>
 </head>
@@ -501,8 +499,7 @@
                     <span id="typing-effect"></span>
                     <span class="typing-cursor"></span>
                 </p>
-                <p class="intro" data-i18n="hero.intro">State-certified Technical Assistant for Informatics (08/2025) focused on IT support, systems, automation (Python), APIs and data.
-Hands-on, structured, and shipping real tools.</p>
+                <p class="intro" data-i18n="hero.intro">State-certified Technical Assistant for Informatics with professional experience in ICT support, software development and process automation. I currently offer independent IT services and volunteer at Patientenstelle Zürich.</p>
                 <a href="#projects" class="cta-button" data-i18n="hero.cta">View Projects</a>
                 <div class="hero-social">
                     <a href="https://github.com/Bua9595" target="_blank" rel="noopener noreferrer"
@@ -589,6 +586,42 @@ Hands-on, structured, and shipping real tools.</p>
                         </div>
                     </a>
 
+                    <article class="project-card">
+                        <div class="project-card-content">
+                            <h3 data-i18n="proj.mapvelia.title">Mapvelia</h3>
+                            <p data-i18n="proj.mapvelia.desc">Multilingual e-commerce shop with an interactive map configurator, payment integration and automated order processing.</p>
+                            <div class="project-stack"><span class="stack-tag">Web</span><span class="stack-tag">Docker</span><span class="stack-tag">Payments</span><span class="stack-tag">APIs</span></div>
+                            <span class="project-cta-label" data-i18n="proj.status.dev">In development</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-card-content">
+                            <h3 data-i18n="proj.jarvis.title">Jarvis</h3>
+                            <p data-i18n="proj.jarvis.desc">Local AI assistant with a custom backend, local language models and mobile interface.</p>
+                            <div class="project-stack"><span class="stack-tag">Python</span><span class="stack-tag">LLM</span><span class="stack-tag">REST API</span></div>
+                            <span class="project-cta-label" data-i18n="proj.status.dev">In development</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-card-content">
+                            <h3 data-i18n="proj.integrator.title">Integrator</h3>
+                            <p data-i18n="proj.integrator.desc">Application and API integration with controlled permissions and deterministic tool rendering.</p>
+                            <div class="project-stack"><span class="stack-tag">TypeScript</span><span class="stack-tag">Node.js</span><span class="stack-tag">OpenAPI</span></div>
+                            <span class="project-cta-label" data-i18n="proj.status.dev">In development</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-card-content">
+                            <h3 data-i18n="proj.jobradar.title">JobRadar</h3>
+                            <p data-i18n="proj.jobradar.desc">Evolution of the job search automation tool into a web application for automated searches, filtering and structured data processing.</p>
+                            <div class="project-stack"><span class="stack-tag">Python</span><span class="stack-tag">FastAPI</span><span class="stack-tag">SQLite</span></div>
+                            <span class="project-cta-label" data-i18n="proj.status.dev">In development</span>
+                        </div>
+                    </article>
+
                 </div>
             </div>
         </section>
@@ -604,8 +637,10 @@ Hands-on, structured, and shipping real tools.</p>
                         <div class="skill-pills">
                             <div class="skill-pill">Python <span class="level-badge level-practical" data-i18n="level.practical">Praktische Erfahrung</span></div>
                             <div class="skill-pill">REST APIs <span class="level-badge level-practical" data-i18n="level.practical">Praktische Erfahrung</span></div>
-                            <div class="skill-pill">JSON / Datenverarbeitung <span class="level-badge level-practical" data-i18n="level.practical">Praktische Erfahrung</span></div>
+                            <div class="skill-pill"><span data-i18n="skills.data">JSON / Data Processing</span> <span class="level-badge level-practical" data-i18n="level.practical">Praktische Erfahrung</span></div>
                             <div class="skill-pill">SQL <span class="level-badge level-solid" data-i18n="level.solid">Solide Grundlagen</span></div>
+                            <div class="skill-pill">SQLite <span class="level-badge level-practical" data-i18n="level.practical">Hands-on</span></div>
+                            <div class="skill-pill"><span data-i18n="skills.pdf">PDF Processing &amp; Format Validation</span> <span class="level-badge level-solid" data-i18n="level.solid">Solid Foundation</span></div>
                         </div>
                     </div>
 
@@ -615,6 +650,10 @@ Hands-on, structured, and shipping real tools.</p>
                             <div class="skill-pill">HTML / CSS <span class="level-badge level-solid" data-i18n="level.solid">Solide Grundlagen</span></div>
                             <div class="skill-pill">JavaScript <span class="level-badge level-solid" data-i18n="level.solid">Solide Grundlagen</span></div>
                             <div class="skill-pill">Git / GitHub <span class="level-badge level-practical" data-i18n="level.practical">Praktische Erfahrung</span></div>
+                            <div class="skill-pill">Svelte <span class="level-badge level-solid" data-i18n="level.solid">Solid Foundation</span></div>
+                            <div class="skill-pill">FastAPI <span class="level-badge level-practical" data-i18n="level.practical">Hands-on</span></div>
+                            <div class="skill-pill">Node.js / TypeScript <span class="level-badge level-solid" data-i18n="level.solid">Solid Foundation</span></div>
+                            <div class="skill-pill">Java <span class="level-badge level-solid" data-i18n="level.solid">Solid Foundation</span></div>
                         </div>
                     </div>
 
@@ -623,24 +662,30 @@ Hands-on, structured, and shipping real tools.</p>
                         <div class="skill-pills">
                             <div class="skill-pill">Windows / Linux <span class="level-badge level-solid" data-i18n="level.solid">Solide Grundlagen</span></div>
                             <div class="skill-pill">Bash / PowerShell <span class="level-badge level-basic" data-i18n="level.basic">Grundkenntnisse</span></div>
-                            <div class="skill-pill">Netzwerktechnik (Cisco) <span class="level-badge level-basic" data-i18n="level.basic">Grundkenntnisse</span></div>
+                            <div class="skill-pill"><span data-i18n="skills.network">Networking (Cisco)</span> <span class="level-badge level-basic" data-i18n="level.basic">Grundkenntnisse</span></div>
+                            <div class="skill-pill">macOS <span class="level-badge level-practical" data-i18n="level.practical">Hands-on</span></div>
+                            <div class="skill-pill">Docker / Docker Compose <span class="level-badge level-practical" data-i18n="level.practical">Hands-on</span></div>
+                            <div class="skill-pill">SSH <span class="level-badge level-practical" data-i18n="level.practical">Hands-on</span></div>
                         </div>
                     </div>
 
                     <div class="skill-category">
                         <h3 data-i18n="skills.cat.itsupport">IT-Support &amp; Infrastruktur</h3>
                         <div class="skill-pills">
-                            <div class="skill-pill">IT-Support &amp; Troubleshooting <span class="level-badge level-solid" data-i18n="level.solid">Solide Grundlagen</span></div>
-                            <div class="skill-pill">Client- &amp; Systemumgebungen <span class="level-badge level-solid" data-i18n="level.solid">Solide Grundlagen</span></div>
+                            <div class="skill-pill"><span data-i18n="skills.support">IT Support &amp; Troubleshooting</span> <span class="level-badge level-solid" data-i18n="level.solid">Solide Grundlagen</span></div>
+                            <div class="skill-pill"><span data-i18n="skills.clients">Client &amp; System Environments</span> <span class="level-badge level-solid" data-i18n="level.solid">Solide Grundlagen</span></div>
                             <div class="skill-pill">AI / LLM-Workflows <span class="level-badge level-practical" data-i18n="level.practical">Praktische Erfahrung</span></div>
+                            <div class="skill-pill">Microsoft 365 <span class="level-badge level-solid" data-i18n="level.solid">Solid Foundation</span></div>
+                            <div class="skill-pill">Active Directory <span class="level-badge level-solid" data-i18n="level.solid">Solid Foundation</span></div>
                         </div>
                     </div>
 
                     <div class="skill-category">
                         <h3 data-i18n="skills.cat.process">Prozess &amp; Arbeitsweise</h3>
                         <div class="skill-pills">
-                            <div class="skill-pill">Strukturierte Problemlösung <span class="level-badge level-practical" data-i18n="level.practical">Praktische Erfahrung</span></div>
-                            <div class="skill-pill">Prozessdisziplin &amp; Zuverlässigkeit <span class="level-badge level-practical" data-i18n="level.practical">Praktische Erfahrung</span></div>
+                            <div class="skill-pill"><span data-i18n="skills.problem">Structured Problem Solving</span> <span class="level-badge level-practical" data-i18n="level.practical">Praktische Erfahrung</span></div>
+                            <div class="skill-pill"><span data-i18n="skills.reliability">Process Discipline &amp; Reliability</span> <span class="level-badge level-practical" data-i18n="level.practical">Praktische Erfahrung</span></div>
+                            <div class="skill-pill"><span data-i18n="skills.docs">Technical Documentation &amp; Testing</span> <span class="level-badge level-solid" data-i18n="level.solid">Solid Foundation</span></div>
                         </div>
                     </div>
 
@@ -654,27 +699,99 @@ Hands-on, structured, and shipping real tools.</p>
                 <h2 data-i18n="section.experience">Experience &amp; Education</h2>
                 <div class="timeline">
 
-                    <div class="timeline-item left reveal-on-scroll" data-year="2025–2026">
+                    <div class="timeline-item left reveal-on-scroll" data-year="2026">
                         <div class="timeline-content">
-                            <h3 data-i18n="exp.builder.title">Independent Builder (IT &amp; Automation)</h3>
-                            <p class="date" data-i18n="label.present">Present</p>
-                            <p data-i18n="exp.builder.desc">Building and improving practical tools (automation, APIs, small web projects) to sharpen IT and engineering skills.</p>
+                            <h3 data-i18n="exp.builder.title">Independent IT Services</h3>
+                            <p class="date" data-i18n="exp.builder.date">Present</p>
+                            <p data-i18n="exp.builder.desc">Custom websites, software solutions, automation and other IT services on request.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item right reveal-on-scroll" data-year="2026">
+                        <div class="timeline-content">
+                            <h3 data-i18n="exp.volunteer.title">Volunteer IT Support | Patientenstelle Zürich</h3>
+                            <p class="date" data-i18n="exp.volunteer.date">06/2026 – present</p>
+                            <p data-i18n="exp.volunteer.desc">User support and process digitalisation; assistance with data consolidation and visualisation.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item left reveal-on-scroll" data-year="2026">
+                        <div class="timeline-content">
+                            <h3 data-i18n="exp.iftest.title">Technical Assistant for Informatics | IFTEST AG, Wettingen</h3>
+                            <p class="date" data-i18n="exp.iftest.date">06/2026 – 10/2026</p>
+                            <p data-i18n="exp.iftest.desc">Design, development, testing, documentation and production rollout of an internal document-processing and quality-assurance solution. Technical evaluation of a telephone system and Microsoft 365, revision of ICT training materials, hardware inventory, first/second-level support and troubleshooting.</p>
                         </div>
                     </div>
 
                     <div class="timeline-item right reveal-on-scroll" data-year="2023–2025">
                         <div class="timeline-content">
-                            <h3 data-i18n="exp.edu.title">State-Certified Technical Assistant for Informatics</h3>
-                            <p class="date" data-i18n="label.country.de">Germany</p>
-                            <p data-i18n="exp.edu.desc">Intensive training in software development, system administration and network engineering as foundation for IT roles.</p>
+                            <h3 data-i18n="exp.edu.title">State-Certified Technical Assistant for Informatics | GBS Schools Munich</h3>
+                            <p class="date" data-i18n="exp.edu.date">09/2023 – 08/2025</p>
+                            <p data-i18n="exp.edu.desc">Vocational school: Java, Python, HTML, CSS, JavaScript, full-stack project with Svelte, Git/GitHub, SQL fundamentals, introduction to MongoDB, IT systems and Cisco networking.</p>
                         </div>
                     </div>
 
-                    <div class="timeline-item left reveal-on-scroll" data-year="2013–2023">
+                    <div class="timeline-item left reveal-on-scroll" data-year="2024">
                         <div class="timeline-content">
-                            <h3 data-i18n="exp.ops.title">Operations &amp; Logistics (Background)</h3>
-                            <p class="date" data-i18n="label.country.de">Germany</p>
-                            <p data-i18n="exp.ops.desc">Developed strong process discipline and reliability in high-throughput environments; transferable to IT operations and support.</p>
+                            <h3 data-i18n="exp.sprecher.title">IT Internship | Sprecher Automation, Garching</h3>
+                            <p class="date" data-i18n="exp.sprecher.date">07/2024 – 08/2024</p>
+                            <p data-i18n="exp.sprecher.desc">Network and user administration, workstation setup and configuration, assistance with IT support and troubleshooting.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item right reveal-on-scroll" data-year="2022–2023">
+                        <div class="timeline-content">
+                            <h3 data-i18n="exp.heine.title">Logistics Specialist | HEINE Optotechnik, Gilching</h3>
+                            <p class="date" data-i18n="exp.heine.date">02/2022 – 09/2023</p>
+                            <p data-i18n="exp.heine.desc">Order picking, stock transfers, Kanban replenishment, goods receipt and dispatch transactions, storage, inventory, production and assembly supply, and transport to quality control and dispatch.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item left reveal-on-scroll" data-year="2020–2021">
+                        <div class="timeline-content">
+                            <h3 data-i18n="exp.tobi.title">Headwaypersonal GmbH | Logistics Assignment at Tobi Kindermöbel</h3>
+                            <p class="date" data-i18n="exp.tobi.date">09/2020 – 02/2021</p>
+                            <p data-i18n="exp.tobi.desc">Shipping, goods receipt, sample inspections and complaint handling.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item right reveal-on-scroll" data-year="2019–2020">
+                        <div class="timeline-content">
+                            <h3 data-i18n="exp.sanacorp.title">Warehouse Employee | Sanacorp, Planegg</h3>
+                            <p class="date" data-i18n="exp.sanacorp.date">07/2019 – 06/2020</p>
+                            <p data-i18n="exp.sanacorp.desc">Replenishing the automated picking system, FEFO stock placement, monitoring excess stock and expiry dates, and operating industrial trucks.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item left reveal-on-scroll" data-year="2018–2019">
+                        <div class="timeline-content">
+                            <h3 data-i18n="exp.sass.title">Logistics Employee | SASS Datentechnik AG, Gilching</h3>
+                            <p class="date" data-i18n="exp.sass.date">07/2018 – 02/2019</p>
+                            <p data-i18n="exp.sass.desc">Goods receipt and dispatch, picking, stocking and inventory.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item right reveal-on-scroll" data-year="2018">
+                        <div class="timeline-content">
+                            <h3 data-i18n="exp.probeam.title">Headwaypersonal GmbH | Logistics Assignment at pro-beam AG, Planegg</h3>
+                            <p class="date" data-i18n="exp.probeam.date">05/2018 – 07/2018</p>
+                            <p data-i18n="exp.probeam.desc">Goods receipt and dispatch.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item left reveal-on-scroll" data-year="2014–2016">
+                        <div class="timeline-content">
+                            <h3 data-i18n="exp.tqhelp.title">Warehouse Assistant | TQ-Systems, Seefeld</h3>
+                            <p class="date" data-i18n="exp.tqhelp.date">09/2014 – 02/2016</p>
+                            <p data-i18n="exp.tqhelp.desc">Warehouse work alongside vocational training.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item right reveal-on-scroll" data-year="2013–2016">
+                        <div class="timeline-content">
+                            <h3 data-i18n="exp.tq.title">Vocational Qualification in Warehouse Logistics | TQ-Systems, Seefeld</h3>
+                            <p class="date" data-i18n="exp.tq.date">09/2013 – 06/2016</p>
+                            <p data-i18n="exp.tq.desc">Completed vocational training as a qualified warehouse logistics specialist.</p>
                         </div>
                     </div>
 
@@ -686,7 +803,7 @@ Hands-on, structured, and shipping real tools.</p>
         <section id="contact" class="reveal-on-scroll">
             <div class="container">
                 <h2 data-i18n="section.contact">Get In Touch</h2>
-                <p data-i18n="contact.body">Open to IT support, automation projects and new opportunities. Reach out by mail, GitHub or LinkedIn.</p>
+                <p data-i18n="contact.body">Enquiries about custom websites, automation and other IT services, as well as IT career opportunities, are welcome. Contact me by email, GitHub or LinkedIn.</p>
                 <div class="contact-links">
                     <a href="mailto:bujupi9595@hotmail.de" title="Email" aria-label="Email"
                        data-umami-event="email_click">
@@ -724,7 +841,7 @@ Hands-on, structured, and shipping real tools.</p>
     </section>
 
     <footer>
-        <p data-i18n="footer.text">Built by Florian Bujupi | © 2025</p>
+        <p data-i18n="footer.text">Built by Florian Bujupi | © 2026</p>
     </footer>
 
     <script>
@@ -816,7 +933,8 @@ Hands-on, structured, and shipping real tools.</p>
                     'nav.contact': 'Contact',
 
                     'hero.cta': 'View Projects',
-                    'hero.intro': 'State-certified Technical Assistant for Informatics (08/2025) focused on IT support, systems, automation (Python), APIs and data.\nHands-on, structured, and shipping real tools.',
+
+                    'hero.intro': "State-certified Technical Assistant for Informatics with professional experience in ICT support, software development and process automation. I currently offer independent IT services and volunteer at Patientenstelle Zürich.",
 
                     'section.projects': 'Projects',
                     'section.skills': 'Skills & Stack',
@@ -845,19 +963,71 @@ Hands-on, structured, and shipping real tools.</p>
                     'label.present': 'Present',
                     'label.country.de': 'Germany',
 
-                    'exp.builder.title': 'Independent Builder (IT & Automation)',
-                    'exp.builder.desc': 'Building and improving practical tools (automation, APIs, small web projects) to sharpen IT and engineering skills.',
-                    'exp.edu.title': 'State-Certified Technical Assistant for Informatics',
-                    'exp.edu.desc': 'Intensive training in software development, system administration and network engineering as foundation for IT roles.',
-                    'exp.ops.title': 'Operations & Logistics (Background)',
-                    'exp.ops.desc': 'Developed strong process discipline and reliability in high-throughput environments; transferable to IT operations and support.',
+                    'exp.builder.title': "Independent IT Services",
 
-                    'contact.body': 'Open to IT support, automation projects and new opportunities. Reach out by mail, GitHub or LinkedIn.',
+                    'exp.builder.desc': "Custom websites, software solutions, automation and other IT services on request.",
+
+                    'exp.edu.title': "State-Certified Technical Assistant for Informatics | GBS Schools Munich",
+
+                    'exp.edu.desc': "Vocational school: Java, Python, HTML, CSS, JavaScript, full-stack project with Svelte, Git/GitHub, SQL fundamentals, introduction to MongoDB, IT systems and Cisco networking.",
+
+
+
+                    'contact.body': "Enquiries about custom websites, automation and other IT services, as well as IT career opportunities, are welcome. Contact me by email, GitHub or LinkedIn.",
 
                     'privacy.summary': 'Privacy Notice',
                     'privacy.text': 'This website uses Umami Analytics — a cookie-free, privacy-compliant analytics tool. No personal data is stored and no tracking cookies are set. Only anonymized page views and clicks on public links (GitHub, LinkedIn, projects) are recorded. No third-party profiling. Contact: bujupi9595@hotmail.de',
 
-                    'footer.text': 'Built by Florian Bujupi | © 2025'
+                    'footer.text': "Built by Florian Bujupi | © 2026",
+                    'exp.builder.date': "Present",
+                    'exp.volunteer.title': "Volunteer IT Support | Patientenstelle Zürich",
+                    'exp.volunteer.date': "06/2026 – present",
+                    'exp.volunteer.desc': "User support and process digitalisation; assistance with data consolidation and visualisation.",
+                    'exp.iftest.title': "Technical Assistant for Informatics | IFTEST AG, Wettingen",
+                    'exp.iftest.date': "06/2026 – 10/2026",
+                    'exp.iftest.desc': "Design, development, testing, documentation and production rollout of an internal document-processing and quality-assurance solution. Technical evaluation of a telephone system and Microsoft 365, revision of ICT training materials, hardware inventory, first/second-level support and troubleshooting.",
+                    'exp.edu.date': "09/2023 – 08/2025",
+                    'exp.sprecher.title': "IT Internship | Sprecher Automation, Garching",
+                    'exp.sprecher.date': "07/2024 – 08/2024",
+                    'exp.sprecher.desc': "Network and user administration, workstation setup and configuration, assistance with IT support and troubleshooting.",
+                    'exp.heine.title': "Logistics Specialist | HEINE Optotechnik, Gilching",
+                    'exp.heine.date': "02/2022 – 09/2023",
+                    'exp.heine.desc': "Order picking, stock transfers, Kanban replenishment, goods receipt and dispatch transactions, storage, inventory, production and assembly supply, and transport to quality control and dispatch.",
+                    'exp.tobi.title': "Headwaypersonal GmbH | Logistics Assignment at Tobi Kindermöbel",
+                    'exp.tobi.date': "09/2020 – 02/2021",
+                    'exp.tobi.desc': "Shipping, goods receipt, sample inspections and complaint handling.",
+                    'exp.sanacorp.title': "Warehouse Employee | Sanacorp, Planegg",
+                    'exp.sanacorp.date': "07/2019 – 06/2020",
+                    'exp.sanacorp.desc': "Replenishing the automated picking system, FEFO stock placement, monitoring excess stock and expiry dates, and operating industrial trucks.",
+                    'exp.sass.title': "Logistics Employee | SASS Datentechnik AG, Gilching",
+                    'exp.sass.date': "07/2018 – 02/2019",
+                    'exp.sass.desc': "Goods receipt and dispatch, picking, stocking and inventory.",
+                    'exp.probeam.title': "Headwaypersonal GmbH | Logistics Assignment at pro-beam AG, Planegg",
+                    'exp.probeam.date': "05/2018 – 07/2018",
+                    'exp.probeam.desc': "Goods receipt and dispatch.",
+                    'exp.tqhelp.title': "Warehouse Assistant | TQ-Systems, Seefeld",
+                    'exp.tqhelp.date': "09/2014 – 02/2016",
+                    'exp.tqhelp.desc': "Warehouse work alongside vocational training.",
+                    'exp.tq.title': "Vocational Qualification in Warehouse Logistics | TQ-Systems, Seefeld",
+                    'exp.tq.date': "09/2013 – 06/2016",
+                    'exp.tq.desc': "Completed vocational training as a qualified warehouse logistics specialist.",
+                    'proj.mapvelia.title': "Mapvelia",
+                    'proj.mapvelia.desc': "Multilingual e-commerce shop with an interactive map configurator, payment integration and automated order processing.",
+                    'proj.jarvis.title': "Jarvis",
+                    'proj.jarvis.desc': "Local AI assistant with a custom backend, local language models and mobile interface.",
+                    'proj.integrator.title': "Integrator",
+                    'proj.integrator.desc': "Application and API integration with controlled permissions and deterministic tool rendering.",
+                    'proj.jobradar.title': "JobRadar",
+                    'proj.jobradar.desc': "Evolution of the job search automation tool into a web application for automated searches, filtering and structured data processing.",
+                    'proj.status.dev': "In development",
+                    'skills.data': "JSON / Data Processing",
+                    'skills.network': "Networking (Cisco)",
+                    'skills.clients': "Client & System Environments",
+                    'skills.problem': "Structured Problem Solving",
+                    'skills.reliability': "Process Discipline & Reliability",
+                    'skills.pdf': "PDF Processing & Format Validation",
+                    'skills.docs': "Technical Documentation & Testing",
+                    'skills.support': "IT Support & Troubleshooting"
                 },
 
                 de: {
@@ -867,7 +1037,8 @@ Hands-on, structured, and shipping real tools.</p>
                     'nav.contact': 'Kontakt',
 
                     'hero.cta': 'Projekte ansehen',
-                    'hero.intro': 'Staatlich geprüfter Technischer Assistent für Informatik (08/2025) mit Fokus auf IT-Support, Systeme, Automatisierung (Python), APIs und Daten.\nPraxisnah, strukturiert, und mit echten Tools.',
+
+                    'hero.intro': "Staatlich geprüfter Technischer Assistent für Informatik mit Berufspraxis im ICT-Support, in der Softwareentwicklung und Prozessautomatisierung. Aktuell biete ich individuelle IT-Dienstleistungen an und engagiere mich ehrenamtlich bei der Patientenstelle Zürich.",
 
                     'section.projects': 'Projekte',
                     'section.skills': 'Skills & Stack',
@@ -896,25 +1067,77 @@ Hands-on, structured, and shipping real tools.</p>
                     'label.present': 'Aktuell',
                     'label.country.de': 'Deutschland',
 
-                    'exp.builder.title': 'Selbstständiger Builder (IT & Automatisierung)',
-                    'exp.builder.desc': 'Entwicklung und Verbesserung praktischer Tools (Automatisierung, APIs, kleine Web-Projekte), um IT-Skills messbar zu steigern.',
-                    'exp.edu.title': 'Staatlich geprüfter Technischer Assistent für Informatik',
-                    'exp.edu.desc': 'Intensive Ausbildung in Softwareentwicklung, Systemadministration und Netzwerktechnik als Basis für IT-Rollen.',
-                    'exp.ops.title': 'Operations & Logistik (Background)',
-                    'exp.ops.desc': 'Hohe Prozessdisziplin und Zuverlässigkeit in stark getakteten Umgebungen – übertragbar auf IT-Betrieb und Support.',
+                    'exp.builder.title': "Selbstständige IT-Dienstleistungen",
 
-                    'contact.body': 'Offen für IT-Support, Automatisierungsprojekte und neue Möglichkeiten. Meld dich gerne per Mail, GitHub oder LinkedIn.',
+                    'exp.builder.desc': "Entwicklung individueller Websites, Softwarelösungen und Automatisierungen sowie weitere IT-Dienstleistungen auf Anfrage.",
+
+                    'exp.edu.title': "Staatlich geprüfter Technischer Assistent für Informatik | GBS Schulen München",
+
+                    'exp.edu.desc': "Berufsfachschule: Java, Python, HTML, CSS, JavaScript, Fullstack-Projekt mit Svelte, Git/GitHub, SQL-Grundlagen, erster Einblick in MongoDB, IT-Systeme und Cisco-Netzwerktechnik.",
+
+
+
+                    'contact.body': "Anfragen zu individuellen Websites, Automatisierungen und weiteren IT-Dienstleistungen sowie berufliche Möglichkeiten im IT-Bereich sind willkommen. Kontakt per E-Mail, GitHub oder LinkedIn.",
 
                     'privacy.summary': 'Datenschutzhinweise',
                     'privacy.text': 'Diese Website verwendet Umami Analytics — ein cookiefreies, datenschutzkonformes Analysetool. Es werden keine personenbezogenen Daten gespeichert und keine Tracking-Cookies gesetzt. Erfasst werden anonymisierte Seitenaufrufe und Klicks auf öffentliche Links (GitHub, LinkedIn, Projekte). Kein Drittanbieter-Profiling. Kontakt: bujupi9595@hotmail.de',
 
-                    'footer.text': 'Erstellt von Florian Bujupi | © 2025'
+                    'footer.text': "Erstellt von Florian Bujupi | © 2026",
+                    'exp.builder.date': "Aktuell",
+                    'exp.volunteer.title': "Ehrenamtlicher IT-Support | Patientenstelle Zürich",
+                    'exp.volunteer.date': "06/2026 – heute",
+                    'exp.volunteer.desc': "Anwendersupport und Digitalisierung von Prozessen; Unterstützung bei Datenkonsolidierung und Visualisierung.",
+                    'exp.iftest.title': "Technischer Assistent für Informatik | IFTEST AG, Wettingen",
+                    'exp.iftest.date': "06/2026 – 10/2026",
+                    'exp.iftest.desc': "Konzeption, Entwicklung, Testing, Dokumentation und produktive Einführung einer internen Softwarelösung zur Dokumentenverarbeitung und Qualitätssicherung. Technische Evaluation einer Telefonanlage und von Microsoft 365, Überarbeitung von ICT-Schulungsunterlagen, Hardwareinventar, 1st/2nd-Level-Support und Fehleranalyse.",
+                    'exp.edu.date': "09/2023 – 08/2025",
+                    'exp.sprecher.title': "IT-Praktikum | Sprecher Automation, Garching",
+                    'exp.sprecher.date': "07/2024 – 08/2024",
+                    'exp.sprecher.desc': "Netzwerk- und Benutzerverwaltung, Einrichtung und Konfiguration von Arbeitsplätzen, Unterstützung im IT-Support und bei der Fehleranalyse.",
+                    'exp.heine.title': "Facharbeiter Logistik | HEINE Optotechnik, Gilching",
+                    'exp.heine.date': "02/2022 – 09/2023",
+                    'exp.heine.desc': "Kommissionierung, Umlagerungen, Kanbanversorgung, Buchung von Warenein- und -ausgängen, Einlagerung, Inventur, Produktions- und Montageversorgung sowie Transporte zur Qualitätskontrolle und zum Versandlager.",
+                    'exp.tobi.title': "Headwaypersonal GmbH | Logistikeinsatz bei Tobi Kindermöbel",
+                    'exp.tobi.date': "09/2020 – 02/2021",
+                    'exp.tobi.desc': "Versand, Warenannahme, Stichprobenkontrolle und Reklamationsbearbeitung.",
+                    'exp.sanacorp.title': "Mitarbeiter im Lager | Sanacorp, Planegg",
+                    'exp.sanacorp.date': "07/2019 – 06/2020",
+                    'exp.sanacorp.desc': "Befüllen des Kommissionierautomaten, Einräumen des Wareneingangs nach FEFO, Überwachung von Übervorrat und Verfalldaten, Umgang mit Flurförderzeugen.",
+                    'exp.sass.title': "Mitarbeiter Logistik | SASS Datentechnik AG, Gilching",
+                    'exp.sass.date': "07/2018 – 02/2019",
+                    'exp.sass.desc': "Wareneingang und -ausgang, Kommissionierung, Warenverräumung und Inventur.",
+                    'exp.probeam.title': "Headwaypersonal GmbH | Logistikeinsatz bei pro-beam AG, Planegg",
+                    'exp.probeam.date': "05/2018 – 07/2018",
+                    'exp.probeam.desc': "Wareneingang und Warenausgang.",
+                    'exp.tqhelp.title': "Aushilfe im Lager | TQ-Systems, Seefeld",
+                    'exp.tqhelp.date': "09/2014 – 02/2016",
+                    'exp.tqhelp.desc': "Lagerarbeit parallel zur Ausbildung.",
+                    'exp.tq.title': "Ausbildung zur Fachkraft für Lagerlogistik | TQ-Systems, Seefeld",
+                    'exp.tq.date': "09/2013 – 06/2016",
+                    'exp.tq.desc': "Abgeschlossene betriebliche Ausbildung zur Fachkraft für Lagerlogistik.",
+                    'proj.mapvelia.title': "Mapvelia",
+                    'proj.mapvelia.desc': "Mehrsprachiger E-Commerce-Shop mit interaktivem Kartenkonfigurator, Zahlungsintegration und automatisierter Bestellverarbeitung.",
+                    'proj.jarvis.title': "Jarvis",
+                    'proj.jarvis.desc': "Lokaler KI-Assistent mit eigenem Backend, lokalen Sprachmodellen und mobiler Benutzeroberfläche.",
+                    'proj.integrator.title': "Integrator",
+                    'proj.integrator.desc': "Integration von Anwendungen und APIs mit kontrollierten Berechtigungen und deterministischer Darstellung von Werkzeugen.",
+                    'proj.jobradar.title': "JobRadar",
+                    'proj.jobradar.desc': "Weiterentwicklung des Bewerbungsagenten zu einer Webanwendung für automatisierte Stellensuche, Filterung und strukturierte Datenverarbeitung.",
+                    'proj.status.dev': "In Entwicklung",
+                    'skills.data': "JSON / Datenverarbeitung",
+                    'skills.network': "Netzwerktechnik (Cisco)",
+                    'skills.clients': "Client- & Systemumgebungen",
+                    'skills.problem': "Strukturierte Problemlösung",
+                    'skills.reliability': "Prozessdisziplin & Zuverlässigkeit",
+                    'skills.pdf': "PDF-Verarbeitung & Formatvalidierung",
+                    'skills.docs': "Technische Dokumentation & Testing",
+                    'skills.support': "IT-Support & Troubleshooting"
                 }
             };
 
             const TITLES_BY_LANG = {
-                en: ['IT Support & Systems', 'Python Automation', 'APIs & Data'],
-                de: ['IT-Support & Systeme', 'Python-Automatisierung', 'APIs & Daten']
+                en: ['IT Support & Systems', 'Web Development', 'Python Automation', 'APIs & Data'],
+                de: ['IT-Support & Systeme', 'Webentwicklung', 'Python-Automatisierung', 'APIs & Daten']
             };
 
             const LS_LANG_KEY = 'site_lang';
@@ -930,10 +1153,10 @@ Hands-on, structured, and shipping real tools.</p>
 function type() {
     const currentTitle = titles[titleIndex] || '';
 
-    const typingSpeed = 150;
-    const deletingSpeed = 75;
-    const holdTime = 4000;
-    const pauseBetweenTitles = 500;
+    const typingSpeed = 40;
+    const deletingSpeed = 50;
+    const holdTime = 3000;
+    const pauseBetweenTitles = 100;
 
     if (isDeleting) {
         charIndex = Math.max(0, charIndex - 1);
