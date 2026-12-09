@@ -6,22 +6,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <!-- Primary SEO -->
-    <title>Florian Bujupi — IT Support, Automation & Portfolio</title>
-    <meta name="description" content="Portfolio von Florian Bujupi — Staatlich geprüfter Technischer Assistent für Informatik. IT-Support, Webentwicklung, Automatisierung und individuelle IT-Dienstleistungen in der Schweiz." />
+    <title>Florian Bujupi. IT Support, Automation & Portfolio</title>
+    <meta name="description" content="Portfolio von Florian Bujupi. Staatlich geprüfter Technischer Assistent für Informatik. IT-Support, Webentwicklung, Automatisierung und individuelle IT-Dienstleistungen in der Schweiz." />
     <meta name="author" content="Florian Bujupi" />
     <meta name="keywords" content="Florian Bujupi, IT Support, Python Automation, Portfolio, Junior IT, Informatik" />
     <link rel="canonical" href="https://bua9595.github.io/" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Florian Bujupi — IT Support & Automation" />
-    <meta property="og:description" content="Praktische Tools, Python-Automatisierung und IT-Projekte — Portfolio von Florian Bujupi." />
+    <meta property="og:title" content="Florian Bujupi. IT Support & Automation" />
+    <meta property="og:description" content="Praktische Tools, Python-Automatisierung und IT-Projekte. Portfolio von Florian Bujupi." />
     <meta property="og:url" content="https://bua9595.github.io/" />
     <meta property="og:image" content="https://bua9595.github.io/img/Bewerbungsagent.png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Florian Bujupi — IT Support & Automation" />
+    <meta name="twitter:title" content="Florian Bujupi. IT Support & Automation" />
     <meta name="twitter:description" content="Praktische Tools, Python-Automatisierung und IT-Projekte." />
     <meta name="twitter:image" content="https://bua9595.github.io/img/Bewerbungsagent.png" />
 
@@ -397,6 +397,11 @@
             font-weight: 600; font-size: 0.85rem;
         }
 
+        .timeline-tasks { list-style: disc; text-align: left; padding-left: 1.15rem; margin: 0.75rem 0 0; font-size: 0.9rem; line-height: 1.55; }
+        .timeline-tasks li { padding-left: 0.15rem; margin-bottom: 0.45rem; }
+        .timeline-tasks li:last-child { margin-bottom: 0; }
+        .timeline-tasks li::marker { color: var(--primary-color); }
+
         /* === Contact === */
         #contact .container { text-align: center; }
         #contact p { max-width: 560px; margin: 0 auto 2.5rem; }
@@ -427,8 +432,8 @@
         }
 
         #privacy summary::-webkit-details-marker { display: none; }
-        #privacy summary::before { content: '+ '; }
-        #privacy details[open] summary::before { content: '− '; }
+        #privacy summary::before { content: '▸ '; }
+        #privacy details[open] summary::before { content: '▾ '; }
         #privacy details[open] summary { margin-bottom: 0.75rem; }
 
         #privacy details p {
@@ -524,12 +529,39 @@
                 <h2 data-i18n="section.projects">Projects</h2>
                 <div class="projects-grid">
 
-                    <!-- BuasBandaiShop -->
+                    <a class="project-card project-link" href="https://mapvelia.com/" target="_blank" rel="noopener noreferrer" data-umami-event="project_click" data-umami-event-project="Mapvelia">
+                        <div class="project-card-content">
+                            <h3 data-i18n="proj.mapvelia.title">Mapvelia</h3>
+                            <p data-i18n="proj.mapvelia.desc">Multilingual e-commerce shop with an interactive map configurator, payment integration and automated order processing.</p>
+                            <div class="project-stack"><span class="stack-tag">Web</span><span class="stack-tag">Docker</span><span class="stack-tag">Payments</span><span class="stack-tag">APIs</span></div>
+                            <span class="project-cta-label" data-i18n="proj.cta.live">Live Demo →</span>
+                        </div>
+                    </a>
+
+                    <a class="project-card project-link"
+                       href="https://github.com/Bua9595/Polymarket_Script"
+                       target="_blank" rel="noopener noreferrer"
+                       data-umami-event="project_click" data-umami-event-project="PolymarketScript">
+                        <img class="project-thumb" src="img/Polymarket_Script.png"
+                             alt="Screenshot Polymarket Script bis Python-Script für Marktdaten via API"
+                             loading="lazy" />
+                        <div class="project-card-content">
+                            <h3 data-i18n="proj.poly.title">Polymarket Script</h3>
+                            <p data-i18n="proj.poly.desc">Holt Marktdaten via API, normalisiert sie und wertet sie strukturiert aus. Python, REST API, Datenverarbeitung.</p>
+                            <div class="project-stack">
+                                <span class="stack-tag">Python</span>
+                                <span class="stack-tag">APIs</span>
+                                <span class="stack-tag">Data Processing</span>
+                            </div>
+                            <span class="project-cta-label" data-i18n="proj.cta.github">GitHub →</span>
+                        </div>
+                    </a>
+
                     <a class="project-card project-link"
                        href="https://bua9595.github.io/BuasBandaiShop/index.html"
                        data-umami-event="project_click" data-umami-event-project="BuasBandaiShop">
                         <img class="project-thumb" src="img/BuasBandaiShop.png"
-                             alt="Screenshot BuasBandaiShop – statischer Web-Store für One Piece TCG Karten"
+                             alt="Screenshot BuasBandaiShop bis statischer Web-Store für One Piece TCG Karten"
                              loading="lazy" />
                         <div class="project-card-content">
                             <h3 data-i18n="proj.shop.title">BuasBandaiShop</h3>
@@ -544,17 +576,16 @@
                         </div>
                     </a>
 
-                    <!-- Bewerbungsagent -->
                     <a class="project-card project-link"
                        href="https://github.com/Bua9595/Bewerbungsagent"
                        target="_blank" rel="noopener noreferrer"
                        data-umami-event="project_click" data-umami-event-project="Bewerbungsagent">
                         <img class="project-thumb" src="img/Bewerbungsagent.png"
-                             alt="Screenshot Bewerbungsagent – Python-Automatisierungstool für Stellenangebote"
+                             alt="Screenshot Bewerbungsagent bis Python-Automatisierungstool für Stellenangebote"
                              loading="lazy" />
                         <div class="project-card-content">
                             <h3 data-i18n="proj.agent.title">Bewerbungsagent</h3>
-                            <p data-i18n="proj.agent.desc">Python-Tool das Stellenanzeigen aus mehreren Quellen sammelt, filtert und strukturiert — demonstriert API-Anbindung, Datenparsing und Automatisierungslogik.</p>
+                            <p data-i18n="proj.agent.desc">Python-Tool das Stellenanzeigen aus mehreren Quellen sammelt, filtert und strukturiert. demonstriert API-Anbindung, Datenparsing und Automatisierungslogik.</p>
                             <div class="project-stack">
                                 <span class="stack-tag">Python</span>
                                 <span class="stack-tag">Requests</span>
@@ -565,35 +596,6 @@
                             <span class="project-cta-label" data-i18n="proj.cta.github">GitHub →</span>
                         </div>
                     </a>
-
-                    <!-- Polymarket Script -->
-                    <a class="project-card project-link"
-                       href="https://github.com/Bua9595/Polymarket_Script"
-                       target="_blank" rel="noopener noreferrer"
-                       data-umami-event="project_click" data-umami-event-project="PolymarketScript">
-                        <img class="project-thumb" src="img/Polymarket_Script.png"
-                             alt="Screenshot Polymarket Script – Python-Script für Marktdaten via API"
-                             loading="lazy" />
-                        <div class="project-card-content">
-                            <h3 data-i18n="proj.poly.title">Polymarket Script</h3>
-                            <p data-i18n="proj.poly.desc">Holt Marktdaten via API, normalisiert sie und wertet sie strukturiert aus — Python, REST API, Datenverarbeitung.</p>
-                            <div class="project-stack">
-                                <span class="stack-tag">Python</span>
-                                <span class="stack-tag">APIs</span>
-                                <span class="stack-tag">Data Processing</span>
-                            </div>
-                            <span class="project-cta-label" data-i18n="proj.cta.github">GitHub →</span>
-                        </div>
-                    </a>
-
-                    <article class="project-card">
-                        <div class="project-card-content">
-                            <h3 data-i18n="proj.mapvelia.title">Mapvelia</h3>
-                            <p data-i18n="proj.mapvelia.desc">Multilingual e-commerce shop with an interactive map configurator, payment integration and automated order processing.</p>
-                            <div class="project-stack"><span class="stack-tag">Web</span><span class="stack-tag">Docker</span><span class="stack-tag">Payments</span><span class="stack-tag">APIs</span></div>
-                            <span class="project-cta-label" data-i18n="proj.status.dev">In development</span>
-                        </div>
-                    </article>
 
                     <article class="project-card">
                         <div class="project-card-content">
@@ -703,95 +705,144 @@
                         <div class="timeline-content">
                             <h3 data-i18n="exp.builder.title">Independent IT Services</h3>
                             <p class="date" data-i18n="exp.builder.date">Present</p>
-                            <p data-i18n="exp.builder.desc">Custom websites, software solutions, automation and other IT services on request.</p>
+                            <ul class="timeline-tasks">
+                                <li data-i18n="exp.builder.task1">Custom websites and web applications</li>
+                                <li data-i18n="exp.builder.task2">Software solutions and process automation</li>
+                                <li data-i18n="exp.builder.task3">Other IT services on request</li>
+                            </ul>
                         </div>
                     </div>
 
                     <div class="timeline-item right reveal-on-scroll" data-year="2026">
                         <div class="timeline-content">
                             <h3 data-i18n="exp.volunteer.title">Volunteer IT Support | Patientenstelle Zürich</h3>
-                            <p class="date" data-i18n="exp.volunteer.date">06/2026 – present</p>
-                            <p data-i18n="exp.volunteer.desc">User support and process digitalisation; assistance with data consolidation and visualisation.</p>
+                            <p class="date" data-i18n="exp.volunteer.date">06/2026 to present</p>
+                            <ul class="timeline-tasks">
+                                <li data-i18n="exp.volunteer.task1">User support</li>
+                                <li data-i18n="exp.volunteer.task2">Process digitalisation</li>
+                                <li data-i18n="exp.volunteer.task3">Assistance with data consolidation and visualisation</li>
+                            </ul>
                         </div>
                     </div>
 
                     <div class="timeline-item left reveal-on-scroll" data-year="2026">
                         <div class="timeline-content">
                             <h3 data-i18n="exp.iftest.title">Technical Assistant for Informatics | IFTEST AG, Wettingen</h3>
-                            <p class="date" data-i18n="exp.iftest.date">06/2026 – 10/2026</p>
-                            <p data-i18n="exp.iftest.desc">Design, development, testing, documentation and production rollout of an internal document-processing and quality-assurance solution. Technical evaluation of a telephone system and Microsoft 365, revision of ICT training materials, hardware inventory, first/second-level support and troubleshooting.</p>
+                            <p class="date" data-i18n="exp.iftest.date">06/2026 / 10/2026</p>
+                            <ul class="timeline-tasks">
+                                <li data-i18n="exp.iftest.task1">Design, development and production rollout of an internal document-processing and quality-assurance solution</li>
+                                <li data-i18n="exp.iftest.task2">Software testing and technical documentation</li>
+                                <li data-i18n="exp.iftest.task3">Evaluation of a new telephony solution, vendor selection and quotation requests</li>
+                                <li data-i18n="exp.iftest.task4">Evaluation of Microsoft 365 for daily operations</li>
+                                <li data-i18n="exp.iftest.task5">Revision of ICT security training materials</li>
+                                <li data-i18n="exp.iftest.task6">Hardware inventory maintenance</li>
+                                <li data-i18n="exp.iftest.task7">First and second level support and troubleshooting</li>
+                            </ul>
                         </div>
                     </div>
 
                     <div class="timeline-item right reveal-on-scroll" data-year="2023–2025">
                         <div class="timeline-content">
                             <h3 data-i18n="exp.edu.title">State-Certified Technical Assistant for Informatics | GBS Schools Munich</h3>
-                            <p class="date" data-i18n="exp.edu.date">09/2023 – 08/2025</p>
-                            <p data-i18n="exp.edu.desc">Vocational school: Java, Python, HTML, CSS, JavaScript, full-stack project with Svelte, Git/GitHub, SQL fundamentals, introduction to MongoDB, IT systems and Cisco networking.</p>
+                            <p class="date" data-i18n="exp.edu.date">09/2023 / 08/2025</p>
+                            <ul class="timeline-tasks">
+                                <li data-i18n="exp.edu.task1">Programming with Java and Python</li>
+                                <li data-i18n="exp.edu.task2">Web development with HTML, CSS and JavaScript; full-stack project with Svelte</li>
+                                <li data-i18n="exp.edu.task3">Version control with Git and GitHub</li>
+                                <li data-i18n="exp.edu.task4">SQL fundamentals and introduction to MongoDB</li>
+                                <li data-i18n="exp.edu.task5">IT systems and Cisco networking</li>
+                            </ul>
                         </div>
                     </div>
 
                     <div class="timeline-item left reveal-on-scroll" data-year="2024">
                         <div class="timeline-content">
                             <h3 data-i18n="exp.sprecher.title">IT Internship | Sprecher Automation, Garching</h3>
-                            <p class="date" data-i18n="exp.sprecher.date">07/2024 – 08/2024</p>
-                            <p data-i18n="exp.sprecher.desc">Network and user administration, workstation setup and configuration, assistance with IT support and troubleshooting.</p>
+                            <p class="date" data-i18n="exp.sprecher.date">07/2024 / 08/2024</p>
+                            <ul class="timeline-tasks">
+                                <li data-i18n="exp.sprecher.task1">Network and user administration</li>
+                                <li data-i18n="exp.sprecher.task2">Workstation setup and configuration</li>
+                                <li data-i18n="exp.sprecher.task3">IT support and troubleshooting</li>
+                            </ul>
                         </div>
                     </div>
 
                     <div class="timeline-item right reveal-on-scroll" data-year="2022–2023">
                         <div class="timeline-content">
                             <h3 data-i18n="exp.heine.title">Logistics Specialist | HEINE Optotechnik, Gilching</h3>
-                            <p class="date" data-i18n="exp.heine.date">02/2022 – 09/2023</p>
-                            <p data-i18n="exp.heine.desc">Order picking, stock transfers, Kanban replenishment, goods receipt and dispatch transactions, storage, inventory, production and assembly supply, and transport to quality control and dispatch.</p>
+                            <p class="date" data-i18n="exp.heine.date">02/2022 / 09/2023</p>
+                            <ul class="timeline-tasks">
+                                <li data-i18n="exp.heine.task1">Order picking, stock transfers and Kanban replenishment</li>
+                                <li data-i18n="exp.heine.task2">Goods transactions, storage and inventory</li>
+                                <li data-i18n="exp.heine.task3">Production and assembly supply</li>
+                                <li data-i18n="exp.heine.task4">Transport to quality control and dispatch</li>
+                            </ul>
                         </div>
                     </div>
 
                     <div class="timeline-item left reveal-on-scroll" data-year="2020–2021">
                         <div class="timeline-content">
                             <h3 data-i18n="exp.tobi.title">Headwaypersonal GmbH | Logistics Assignment at Tobi Kindermöbel</h3>
-                            <p class="date" data-i18n="exp.tobi.date">09/2020 – 02/2021</p>
-                            <p data-i18n="exp.tobi.desc">Shipping, goods receipt, sample inspections and complaint handling.</p>
+                            <p class="date" data-i18n="exp.tobi.date">09/2020 / 02/2021</p>
+                            <ul class="timeline-tasks">
+                                <li data-i18n="exp.tobi.task1">Shipping and goods receipt</li>
+                                <li data-i18n="exp.tobi.task2">Sample inspections and complaint handling</li>
+                            </ul>
                         </div>
                     </div>
 
                     <div class="timeline-item right reveal-on-scroll" data-year="2019–2020">
                         <div class="timeline-content">
                             <h3 data-i18n="exp.sanacorp.title">Warehouse Employee | Sanacorp, Planegg</h3>
-                            <p class="date" data-i18n="exp.sanacorp.date">07/2019 – 06/2020</p>
-                            <p data-i18n="exp.sanacorp.desc">Replenishing the automated picking system, FEFO stock placement, monitoring excess stock and expiry dates, and operating industrial trucks.</p>
+                            <p class="date" data-i18n="exp.sanacorp.date">07/2019 / 06/2020</p>
+                            <ul class="timeline-tasks">
+                                <li data-i18n="exp.sanacorp.task1">Replenishing the automated picking system</li>
+                                <li data-i18n="exp.sanacorp.task2">Stock placement according to FEFO</li>
+                                <li data-i18n="exp.sanacorp.task3">Monitoring excess stock and expiry dates</li>
+                                <li data-i18n="exp.sanacorp.task4">Operating industrial trucks</li>
+                            </ul>
                         </div>
                     </div>
 
                     <div class="timeline-item left reveal-on-scroll" data-year="2018–2019">
                         <div class="timeline-content">
                             <h3 data-i18n="exp.sass.title">Logistics Employee | SASS Datentechnik AG, Gilching</h3>
-                            <p class="date" data-i18n="exp.sass.date">07/2018 – 02/2019</p>
-                            <p data-i18n="exp.sass.desc">Goods receipt and dispatch, picking, stocking and inventory.</p>
+                            <p class="date" data-i18n="exp.sass.date">07/2018 / 02/2019</p>
+                            <ul class="timeline-tasks">
+                                <li data-i18n="exp.sass.task1">Goods receipt and dispatch</li>
+                                <li data-i18n="exp.sass.task2">Picking and stocking</li>
+                                <li data-i18n="exp.sass.task3">Inventory</li>
+                            </ul>
                         </div>
                     </div>
 
                     <div class="timeline-item right reveal-on-scroll" data-year="2018">
                         <div class="timeline-content">
                             <h3 data-i18n="exp.probeam.title">Headwaypersonal GmbH | Logistics Assignment at pro-beam AG, Planegg</h3>
-                            <p class="date" data-i18n="exp.probeam.date">05/2018 – 07/2018</p>
-                            <p data-i18n="exp.probeam.desc">Goods receipt and dispatch.</p>
+                            <p class="date" data-i18n="exp.probeam.date">05/2018 / 07/2018</p>
+                            <ul class="timeline-tasks">
+                                <li data-i18n="exp.probeam.task1">Goods receipt and dispatch</li>
+                            </ul>
                         </div>
                     </div>
 
                     <div class="timeline-item left reveal-on-scroll" data-year="2014–2016">
                         <div class="timeline-content">
                             <h3 data-i18n="exp.tqhelp.title">Warehouse Assistant | TQ-Systems, Seefeld</h3>
-                            <p class="date" data-i18n="exp.tqhelp.date">09/2014 – 02/2016</p>
-                            <p data-i18n="exp.tqhelp.desc">Warehouse work alongside vocational training.</p>
+                            <p class="date" data-i18n="exp.tqhelp.date">09/2014 / 02/2016</p>
+                            <ul class="timeline-tasks">
+                                <li data-i18n="exp.tqhelp.task1">Weekend warehouse work alongside vocational training</li>
+                            </ul>
                         </div>
                     </div>
 
                     <div class="timeline-item right reveal-on-scroll" data-year="2013–2016">
                         <div class="timeline-content">
                             <h3 data-i18n="exp.tq.title">Vocational Qualification in Warehouse Logistics | TQ-Systems, Seefeld</h3>
-                            <p class="date" data-i18n="exp.tq.date">09/2013 – 06/2016</p>
-                            <p data-i18n="exp.tq.desc">Completed vocational training as a qualified warehouse logistics specialist.</p>
+                            <p class="date" data-i18n="exp.tq.date">09/2013 / 06/2016</p>
+                            <ul class="timeline-tasks">
+                                <li data-i18n="exp.tq.task1">Completed vocational training as a qualified warehouse logistics specialist</li>
+                            </ul>
                         </div>
                     </div>
 
@@ -835,7 +886,7 @@
         <div class="container">
             <details>
                 <summary data-i18n="privacy.summary">Datenschutzhinweise</summary>
-                <p data-i18n="privacy.text">Diese Website verwendet Umami Analytics — ein cookiefreies, datenschutzkonformes Analysetool. Es werden keine personenbezogenen Daten gespeichert und keine Tracking-Cookies gesetzt. Erfasst werden anonymisierte Seitenaufrufe und Klicks auf öffentliche Links (GitHub, LinkedIn, Projekte). Kein Drittanbieter-Profiling. Kontakt: bujupi9595@hotmail.de</p>
+                <p data-i18n="privacy.text">Diese Website verwendet Umami Analytics, ein cookiefreies, datenschutzkonformes Analysetool. Es werden keine personenbezogenen Daten gespeichert und keine Tracking-Cookies gesetzt. Erfasst werden anonymisierte Seitenaufrufe und Klicks auf öffentliche Links (GitHub, LinkedIn, Projekte). Kein Drittanbieter-Profiling. Kontakt: bujupi9595@hotmail.de</p>
             </details>
         </div>
     </section>
@@ -954,9 +1005,9 @@
                     'proj.shop.title': 'BuasBandaiShop',
                     'proj.shop.desc': 'Static web store for One Piece TCG cards with structured product listings, clean UI and direct GitHub Pages deploy.',
                     'proj.agent.title': 'Bewerbungsagent',
-                    'proj.agent.desc': 'Python tool that collects, filters and structures job postings from multiple sources — demonstrates API integration, data parsing and automation logic.',
+                    'proj.agent.desc': 'Python tool that collects, filters and structures job postings from multiple sources. demonstrates API integration, data parsing and automation logic.',
                     'proj.poly.title': 'Polymarket Script',
-                    'proj.poly.desc': 'Fetches market data via API, normalizes it and evaluates it in a structured way — Python, REST API, data processing.',
+                    'proj.poly.desc': 'Fetches market data via API, normalizes it and evaluates it in a structured way. Python, REST API, data processing.',
                     'proj.cta.live': 'Live Demo →',
                     'proj.cta.github': 'GitHub →',
 
@@ -965,52 +1016,87 @@
 
                     'exp.builder.title': "Independent IT Services",
 
-                    'exp.builder.desc': "Custom websites, software solutions, automation and other IT services on request.",
+                    'exp.builder.task1': "Custom websites and web applications",
+                    'exp.builder.task2': "Software solutions and process automation",
+                    'exp.builder.task3': "Other IT services on request",
 
                     'exp.edu.title': "State-Certified Technical Assistant for Informatics | GBS Schools Munich",
 
-                    'exp.edu.desc': "Vocational school: Java, Python, HTML, CSS, JavaScript, full-stack project with Svelte, Git/GitHub, SQL fundamentals, introduction to MongoDB, IT systems and Cisco networking.",
+                    'exp.edu.task1': "Programming with Java and Python",
+                    'exp.edu.task2': "Web development with HTML, CSS and JavaScript; full-stack project with Svelte",
+                    'exp.edu.task3': "Version control with Git and GitHub",
+                    'exp.edu.task4': "SQL fundamentals and introduction to MongoDB",
+                    'exp.edu.task5': "IT systems and Cisco networking",
 
 
 
                     'contact.body': "Enquiries about custom websites, automation and other IT services, as well as IT career opportunities, are welcome. Contact me by email, GitHub or LinkedIn.",
 
                     'privacy.summary': 'Privacy Notice',
-                    'privacy.text': 'This website uses Umami Analytics — a cookie-free, privacy-compliant analytics tool. No personal data is stored and no tracking cookies are set. Only anonymized page views and clicks on public links (GitHub, LinkedIn, projects) are recorded. No third-party profiling. Contact: bujupi9595@hotmail.de',
+                    'privacy.text': 'This website uses Umami Analytics, a cookie-free, privacy-compliant analytics tool. No personal data is stored and no tracking cookies are set. Only anonymized page views and clicks on public links (GitHub, LinkedIn, projects) are recorded. No third-party profiling. Contact: bujupi9595@hotmail.de',
 
                     'footer.text': "Built by Florian Bujupi | © 2026",
                     'exp.builder.date': "Present",
                     'exp.volunteer.title': "Volunteer IT Support | Patientenstelle Zürich",
-                    'exp.volunteer.date': "06/2026 – present",
-                    'exp.volunteer.desc': "User support and process digitalisation; assistance with data consolidation and visualisation.",
+                    'exp.volunteer.date': "06/2026 to present",
+
+                    'exp.volunteer.task1': "User support",
+                    'exp.volunteer.task2': "Process digitalisation",
+                    'exp.volunteer.task3': "Assistance with data consolidation and visualisation",
                     'exp.iftest.title': "Technical Assistant for Informatics | IFTEST AG, Wettingen",
-                    'exp.iftest.date': "06/2026 – 10/2026",
-                    'exp.iftest.desc': "Design, development, testing, documentation and production rollout of an internal document-processing and quality-assurance solution. Technical evaluation of a telephone system and Microsoft 365, revision of ICT training materials, hardware inventory, first/second-level support and troubleshooting.",
-                    'exp.edu.date': "09/2023 – 08/2025",
+                    'exp.iftest.date': "06/2026 / 10/2026",
+
+                    'exp.iftest.task1': "Design, development and production rollout of an internal document-processing and quality-assurance solution",
+                    'exp.iftest.task2': "Software testing and technical documentation",
+                    'exp.iftest.task3': "Evaluation of a new telephony solution, vendor selection and quotation requests",
+                    'exp.iftest.task4': "Evaluation of Microsoft 365 for daily operations",
+                    'exp.iftest.task5': "Revision of ICT security training materials",
+                    'exp.iftest.task6': "Hardware inventory maintenance",
+                    'exp.iftest.task7': "First and second level support and troubleshooting",
+                    'exp.edu.date': "09/2023 / 08/2025",
                     'exp.sprecher.title': "IT Internship | Sprecher Automation, Garching",
-                    'exp.sprecher.date': "07/2024 – 08/2024",
-                    'exp.sprecher.desc': "Network and user administration, workstation setup and configuration, assistance with IT support and troubleshooting.",
+                    'exp.sprecher.date': "07/2024 / 08/2024",
+
+                    'exp.sprecher.task1': "Network and user administration",
+                    'exp.sprecher.task2': "Workstation setup and configuration",
+                    'exp.sprecher.task3': "IT support and troubleshooting",
                     'exp.heine.title': "Logistics Specialist | HEINE Optotechnik, Gilching",
-                    'exp.heine.date': "02/2022 – 09/2023",
-                    'exp.heine.desc': "Order picking, stock transfers, Kanban replenishment, goods receipt and dispatch transactions, storage, inventory, production and assembly supply, and transport to quality control and dispatch.",
+                    'exp.heine.date': "02/2022 / 09/2023",
+
+                    'exp.heine.task1': "Order picking, stock transfers and Kanban replenishment",
+                    'exp.heine.task2': "Goods transactions, storage and inventory",
+                    'exp.heine.task3': "Production and assembly supply",
+                    'exp.heine.task4': "Transport to quality control and dispatch",
                     'exp.tobi.title': "Headwaypersonal GmbH | Logistics Assignment at Tobi Kindermöbel",
-                    'exp.tobi.date': "09/2020 – 02/2021",
-                    'exp.tobi.desc': "Shipping, goods receipt, sample inspections and complaint handling.",
+                    'exp.tobi.date': "09/2020 / 02/2021",
+
+                    'exp.tobi.task1': "Shipping and goods receipt",
+                    'exp.tobi.task2': "Sample inspections and complaint handling",
                     'exp.sanacorp.title': "Warehouse Employee | Sanacorp, Planegg",
-                    'exp.sanacorp.date': "07/2019 – 06/2020",
-                    'exp.sanacorp.desc': "Replenishing the automated picking system, FEFO stock placement, monitoring excess stock and expiry dates, and operating industrial trucks.",
+                    'exp.sanacorp.date': "07/2019 / 06/2020",
+
+                    'exp.sanacorp.task1': "Replenishing the automated picking system",
+                    'exp.sanacorp.task2': "Stock placement according to FEFO",
+                    'exp.sanacorp.task3': "Monitoring excess stock and expiry dates",
+                    'exp.sanacorp.task4': "Operating industrial trucks",
                     'exp.sass.title': "Logistics Employee | SASS Datentechnik AG, Gilching",
-                    'exp.sass.date': "07/2018 – 02/2019",
-                    'exp.sass.desc': "Goods receipt and dispatch, picking, stocking and inventory.",
+                    'exp.sass.date': "07/2018 / 02/2019",
+
+                    'exp.sass.task1': "Goods receipt and dispatch",
+                    'exp.sass.task2': "Picking and stocking",
+                    'exp.sass.task3': "Inventory",
                     'exp.probeam.title': "Headwaypersonal GmbH | Logistics Assignment at pro-beam AG, Planegg",
-                    'exp.probeam.date': "05/2018 – 07/2018",
-                    'exp.probeam.desc': "Goods receipt and dispatch.",
+                    'exp.probeam.date': "05/2018 / 07/2018",
+
+                    'exp.probeam.task1': "Goods receipt and dispatch",
                     'exp.tqhelp.title': "Warehouse Assistant | TQ-Systems, Seefeld",
-                    'exp.tqhelp.date': "09/2014 – 02/2016",
-                    'exp.tqhelp.desc': "Warehouse work alongside vocational training.",
+                    'exp.tqhelp.date': "09/2014 / 02/2016",
+
+                    'exp.tqhelp.task1': "Weekend warehouse work alongside vocational training",
                     'exp.tq.title': "Vocational Qualification in Warehouse Logistics | TQ-Systems, Seefeld",
-                    'exp.tq.date': "09/2013 – 06/2016",
-                    'exp.tq.desc': "Completed vocational training as a qualified warehouse logistics specialist.",
+                    'exp.tq.date': "09/2013 / 06/2016",
+
+                    'exp.tq.task1': "Completed vocational training as a qualified warehouse logistics specialist",
                     'proj.mapvelia.title': "Mapvelia",
                     'proj.mapvelia.desc': "Multilingual e-commerce shop with an interactive map configurator, payment integration and automated order processing.",
                     'proj.jarvis.title': "Jarvis",
@@ -1058,9 +1144,9 @@
                     'proj.shop.title': 'BuasBandaiShop',
                     'proj.shop.desc': 'Statischer Web-Store für One Piece TCG mit strukturierter Produktliste, sauberem UI und direktem GitHub Pages Deploy.',
                     'proj.agent.title': 'Bewerbungsagent',
-                    'proj.agent.desc': 'Python-Tool das Stellenanzeigen aus mehreren Quellen sammelt, filtert und strukturiert — demonstriert API-Anbindung, Datenparsing und Automatisierungslogik.',
+                    'proj.agent.desc': 'Python-Tool das Stellenanzeigen aus mehreren Quellen sammelt, filtert und strukturiert. demonstriert API-Anbindung, Datenparsing und Automatisierungslogik.',
                     'proj.poly.title': 'Polymarket Script',
-                    'proj.poly.desc': 'Holt Marktdaten via API, normalisiert sie und wertet sie strukturiert aus — Python, REST API, Datenverarbeitung.',
+                    'proj.poly.desc': 'Holt Marktdaten via API, normalisiert sie und wertet sie strukturiert aus. Python, REST API, Datenverarbeitung.',
                     'proj.cta.live': 'Live Demo →',
                     'proj.cta.github': 'GitHub →',
 
@@ -1069,52 +1155,87 @@
 
                     'exp.builder.title': "Selbstständige IT-Dienstleistungen",
 
-                    'exp.builder.desc': "Entwicklung individueller Websites, Softwarelösungen und Automatisierungen sowie weitere IT-Dienstleistungen auf Anfrage.",
+                    'exp.builder.task1': "Individuelle Websites und Webanwendungen",
+                    'exp.builder.task2': "Softwarelösungen und Prozessautomatisierung",
+                    'exp.builder.task3': "Weitere IT-Dienstleistungen auf Anfrage",
 
                     'exp.edu.title': "Staatlich geprüfter Technischer Assistent für Informatik | GBS Schulen München",
 
-                    'exp.edu.desc': "Berufsfachschule: Java, Python, HTML, CSS, JavaScript, Fullstack-Projekt mit Svelte, Git/GitHub, SQL-Grundlagen, erster Einblick in MongoDB, IT-Systeme und Cisco-Netzwerktechnik.",
+                    'exp.edu.task1': "Programmierung mit Java und Python",
+                    'exp.edu.task2': "Webentwicklung mit HTML, CSS und JavaScript; Fullstack-Projekt mit Svelte",
+                    'exp.edu.task3': "Versionsverwaltung mit Git und GitHub",
+                    'exp.edu.task4': "SQL-Grundlagen und Einführung in MongoDB",
+                    'exp.edu.task5': "IT-Systeme und Cisco-Netzwerktechnik",
 
 
 
                     'contact.body': "Anfragen zu individuellen Websites, Automatisierungen und weiteren IT-Dienstleistungen sowie berufliche Möglichkeiten im IT-Bereich sind willkommen. Kontakt per E-Mail, GitHub oder LinkedIn.",
 
                     'privacy.summary': 'Datenschutzhinweise',
-                    'privacy.text': 'Diese Website verwendet Umami Analytics — ein cookiefreies, datenschutzkonformes Analysetool. Es werden keine personenbezogenen Daten gespeichert und keine Tracking-Cookies gesetzt. Erfasst werden anonymisierte Seitenaufrufe und Klicks auf öffentliche Links (GitHub, LinkedIn, Projekte). Kein Drittanbieter-Profiling. Kontakt: bujupi9595@hotmail.de',
+                    'privacy.text': 'Diese Website verwendet Umami Analytics, ein cookiefreies, datenschutzkonformes Analysetool. Es werden keine personenbezogenen Daten gespeichert und keine Tracking-Cookies gesetzt. Erfasst werden anonymisierte Seitenaufrufe und Klicks auf öffentliche Links (GitHub, LinkedIn, Projekte). Kein Drittanbieter-Profiling. Kontakt: bujupi9595@hotmail.de',
 
                     'footer.text': "Erstellt von Florian Bujupi | © 2026",
                     'exp.builder.date': "Aktuell",
                     'exp.volunteer.title': "Ehrenamtlicher IT-Support | Patientenstelle Zürich",
-                    'exp.volunteer.date': "06/2026 – heute",
-                    'exp.volunteer.desc': "Anwendersupport und Digitalisierung von Prozessen; Unterstützung bei Datenkonsolidierung und Visualisierung.",
+                    'exp.volunteer.date': "06/2026 bis heute",
+
+                    'exp.volunteer.task1': "Anwendersupport",
+                    'exp.volunteer.task2': "Digitalisierung von Prozessen",
+                    'exp.volunteer.task3': "Unterstützung bei Datenkonsolidierung und Visualisierung",
                     'exp.iftest.title': "Technischer Assistent für Informatik | IFTEST AG, Wettingen",
-                    'exp.iftest.date': "06/2026 – 10/2026",
-                    'exp.iftest.desc': "Konzeption, Entwicklung, Testing, Dokumentation und produktive Einführung einer internen Softwarelösung zur Dokumentenverarbeitung und Qualitätssicherung. Technische Evaluation einer Telefonanlage und von Microsoft 365, Überarbeitung von ICT-Schulungsunterlagen, Hardwareinventar, 1st/2nd-Level-Support und Fehleranalyse.",
-                    'exp.edu.date': "09/2023 – 08/2025",
+                    'exp.iftest.date': "06/2026 / 10/2026",
+
+                    'exp.iftest.task1': "Konzeption, Entwicklung und produktive Einführung einer internen Softwarelösung zur Dokumentenverarbeitung und Qualitätssicherung",
+                    'exp.iftest.task2': "Softwaretesting und technische Dokumentation",
+                    'exp.iftest.task3': "Evaluierung einer neuen Telefonielösung, Anbieterauswahl und Einholung von Offerten",
+                    'exp.iftest.task4': "Evaluierung von Microsoft 365 für den Arbeitsalltag",
+                    'exp.iftest.task5': "Überarbeitung von ICT-Schulungsunterlagen zur IT-Sicherheit",
+                    'exp.iftest.task6': "Pflege des Hardwareinventars",
+                    'exp.iftest.task7': "1st/2nd-Level-Support und Fehleranalyse",
+                    'exp.edu.date': "09/2023 / 08/2025",
                     'exp.sprecher.title': "IT-Praktikum | Sprecher Automation, Garching",
-                    'exp.sprecher.date': "07/2024 – 08/2024",
-                    'exp.sprecher.desc': "Netzwerk- und Benutzerverwaltung, Einrichtung und Konfiguration von Arbeitsplätzen, Unterstützung im IT-Support und bei der Fehleranalyse.",
+                    'exp.sprecher.date': "07/2024 / 08/2024",
+
+                    'exp.sprecher.task1': "Netzwerk- und Benutzerverwaltung",
+                    'exp.sprecher.task2': "Einrichtung und Konfiguration von Arbeitsplätzen",
+                    'exp.sprecher.task3': "IT-Support und Fehleranalyse",
                     'exp.heine.title': "Facharbeiter Logistik | HEINE Optotechnik, Gilching",
-                    'exp.heine.date': "02/2022 – 09/2023",
-                    'exp.heine.desc': "Kommissionierung, Umlagerungen, Kanbanversorgung, Buchung von Warenein- und -ausgängen, Einlagerung, Inventur, Produktions- und Montageversorgung sowie Transporte zur Qualitätskontrolle und zum Versandlager.",
+                    'exp.heine.date': "02/2022 / 09/2023",
+
+                    'exp.heine.task1': "Kommissionierung, Umlagerungen und Kanbanversorgung",
+                    'exp.heine.task2': "Warenbuchungen, Einlagerung und Inventur",
+                    'exp.heine.task3': "Produktions- und Montageversorgung",
+                    'exp.heine.task4': "Transporte zur Qualitätskontrolle und zum Versandlager",
                     'exp.tobi.title': "Headwaypersonal GmbH | Logistikeinsatz bei Tobi Kindermöbel",
-                    'exp.tobi.date': "09/2020 – 02/2021",
-                    'exp.tobi.desc': "Versand, Warenannahme, Stichprobenkontrolle und Reklamationsbearbeitung.",
+                    'exp.tobi.date': "09/2020 / 02/2021",
+
+                    'exp.tobi.task1': "Versand und Warenannahme",
+                    'exp.tobi.task2': "Stichprobenkontrolle und Reklamationsbearbeitung",
                     'exp.sanacorp.title': "Mitarbeiter im Lager | Sanacorp, Planegg",
-                    'exp.sanacorp.date': "07/2019 – 06/2020",
-                    'exp.sanacorp.desc': "Befüllen des Kommissionierautomaten, Einräumen des Wareneingangs nach FEFO, Überwachung von Übervorrat und Verfalldaten, Umgang mit Flurförderzeugen.",
+                    'exp.sanacorp.date': "07/2019 / 06/2020",
+
+                    'exp.sanacorp.task1': "Befüllen des Kommissionierautomaten",
+                    'exp.sanacorp.task2': "Einlagerung nach FEFO",
+                    'exp.sanacorp.task3': "Überwachung von Übervorrat und Verfalldaten",
+                    'exp.sanacorp.task4': "Umgang mit Flurförderzeugen",
                     'exp.sass.title': "Mitarbeiter Logistik | SASS Datentechnik AG, Gilching",
-                    'exp.sass.date': "07/2018 – 02/2019",
-                    'exp.sass.desc': "Wareneingang und -ausgang, Kommissionierung, Warenverräumung und Inventur.",
+                    'exp.sass.date': "07/2018 / 02/2019",
+
+                    'exp.sass.task1': "Wareneingang und Warenausgang",
+                    'exp.sass.task2': "Kommissionierung und Warenverräumung",
+                    'exp.sass.task3': "Inventur",
                     'exp.probeam.title': "Headwaypersonal GmbH | Logistikeinsatz bei pro-beam AG, Planegg",
-                    'exp.probeam.date': "05/2018 – 07/2018",
-                    'exp.probeam.desc': "Wareneingang und Warenausgang.",
+                    'exp.probeam.date': "05/2018 / 07/2018",
+
+                    'exp.probeam.task1': "Wareneingang und Warenausgang",
                     'exp.tqhelp.title': "Aushilfe im Lager | TQ-Systems, Seefeld",
-                    'exp.tqhelp.date': "09/2014 – 02/2016",
-                    'exp.tqhelp.desc': "Lagerarbeit parallel zur Ausbildung.",
+                    'exp.tqhelp.date': "09/2014 / 02/2016",
+
+                    'exp.tqhelp.task1': "Lagerarbeit am Wochenende parallel zur Ausbildung",
                     'exp.tq.title': "Ausbildung zur Fachkraft für Lagerlogistik | TQ-Systems, Seefeld",
-                    'exp.tq.date': "09/2013 – 06/2016",
-                    'exp.tq.desc': "Abgeschlossene betriebliche Ausbildung zur Fachkraft für Lagerlogistik.",
+                    'exp.tq.date': "09/2013 / 06/2016",
+
+                    'exp.tq.task1': "Abgeschlossene betriebliche Ausbildung zur Fachkraft für Lagerlogistik",
                     'proj.mapvelia.title': "Mapvelia",
                     'proj.mapvelia.desc': "Mehrsprachiger E-Commerce-Shop mit interaktivem Kartenkonfigurator, Zahlungsintegration und automatisierter Bestellverarbeitung.",
                     'proj.jarvis.title': "Jarvis",
